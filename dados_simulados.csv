@@ -1,0 +1,18 @@
+Horário,Consumo do Eletroposto (kWh),Geração Solar (kWh),Energia Solar Utilizada (kWh),Energia da Bateria Utilizada (kWh),Energia da Rede Utilizada (kWh),Ação Inteligente
+6,20,0,0,20,0.0,Usar solar + bateria
+7,25,5,5,20,0.0,Usar solar + bateria
+8,30,15,15,10,5.0,Usar solar + rede elétrica
+9,35,30,30,0,5.0,Usar solar + rede elétrica
+10,45,50,45,0,0.0,Usar energia solar e armazenar excedente
+11,55,70,55,0,0.0,Usar energia solar e armazenar excedente
+12,60,85,60,0,0.0,Usar energia solar e armazenar excedente
+13,70,95,70,0,0.0,Usar energia solar e armazenar excedente
+14,75,100,75,0,0.0,Usar energia solar e armazenar excedente
+15,80,90,80,0,0.0,Usar energia solar e armazenar excedente
+16,85,75,75,10,0.0,Usar solar + bateria
+17,90,55,55,35,0.0,Usar solar + bateria
+18,100,30,30,55,12.0,Horário de pico: reduzir potência e usar rede
+19,110,10,10,0,80.0,Horário de pico: reduzir potência e usar rede
+20,105,0,0,0,84.0,Horário de pico: reduzir potência e usar rede
+21,95,0,0,0,76.0,Horário de pico: reduzir potência e usar rede
+22,70,0,0,0,70.0,Usar solar + rede elétrica
