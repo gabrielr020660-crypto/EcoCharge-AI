@@ -168,7 +168,7 @@ Adicionar aqui a imagem gerada pelo sistema:
 
 Link do vídeo no YouTube:
 
-(Adicionar link após upload)
+https://youtu.be/EPhbbd1zsOs
 
 ---
 
